@@ -2,6 +2,11 @@
 
 This project is a comprehensive static website clone and UI modernization of the Don Bosco College of Arts and Science official website. It serves as a professional demonstration of modern web design principles applied to an institutional context.
 
+## Live Demo
+
+You can view the live deployment of this project at the following link:
+https://don-bosco-college-clone.vercel.app/
+
 ## Project Overview
 
 This is my first major static website project, built entirely using semantic HTML and custom CSS. The primary goal was to take the existing structure of the college website and transform it into a sleek, responsive, and user-friendly interface while maintaining the core identity of the institution.
